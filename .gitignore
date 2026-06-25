@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+Ollama/
+output/
+uploads/
+streamlit.log
+streamlit_err.log
+*.ogg
+*.mp3
